@@ -11,7 +11,6 @@ Haunted House as I bought it in ~2023.   Everything mostly working when I purcha
 ![[2liO5driyerL_-WsfOB2fA-0.JPEG]]
 
 
-![[IMG_1019.MOV]]
 The first issue that popped up was that the lower right flipper on the main playfield would go "weak" sometimes.. and sometimes come back.  Then last summer I was getting ready to pack it up and bring it back to Somerville when all the solenoid power went dead.
 
 Brought it home and started pulling it apart
@@ -175,7 +174,7 @@ There were lots. Metal is sharp. There was blood.
 
 ![[IMG_0017.JPEG]]
 
-Like this little SOB. How the heck are you actually supposed to change this bulb?!?!
+Like this little guy. How the heck are you actually supposed to change this bulb?!?!
 
 ![[IMG_0012.JPEG]]
 
@@ -284,7 +283,7 @@ The backbox lock was super stuck. It took me 20 minutes to open the lock. Some.c
 
 ![[IMG_0319.JPEG]]
 
-
+This really is a terrible design.  To unlock the backbox, you have to torque this big heavy bar, against the friction of the metal on both the near and far sides of the backbox, and it all comes down to a twisting shear force on the key itself.  Its a recipe for snapping off a key.  Terrible design.
 
 
 ![[IMG_0320.JPEG]]
@@ -292,6 +291,7 @@ The backbox lock was super stuck. It took me 20 minutes to open the lock. Some.c
 
 I was unhappy with the state of the metal on the exterior on the machine.  I originally was just planning to clean it in alchohol bath. But then I decided to powder coat it black instead.
 
+Yuk.
 
 ![[IMG_9802.JPEG]]
 
@@ -345,7 +345,7 @@ Ramp sticker. BEWARE! ENTER AT YOUR OWN RISK!!!
 ![[2CA981A2-78F4-4721-9E4F-C413A7149388.JPEG]]
 
 
-Side art blades. back plastic pieces.    Tacky?... yeah, a little.
+Side art blades. back plastic pieces. 
 
 ![[F3FB8B3A-DCAA-4CE3-820B-C6A7576374DF.JPEG]]
 Putting the playfield back, I ran into this weird issue where the flipper shaft was interfering with the lower playfield plexiglass protector.  I clipped it and it worked.
@@ -363,14 +363,16 @@ Clipped it off.
 
 
 Finally, got it all back together. Went to power it on.... and nothing.
+
+It was just the main fuse had come unlocked. Then it worked!
+
 ![[poweron.mp4]]
-It was just the main fuse. Easy fix.
 
-Then it worked!
+Ouuuuu. glowy.
 
-![[32567B17-F82C-47FE-B727-15D35167C074.JPEG]]
 
-![[8B7B40DF-FB3B-4E53-9780-9375F84CCD05.JPEG]]
+
+
 
 Ta-dah!
 ![[3F4DC89C-F30A-4EF6-8C58-65415F58576F.JPEG]]
@@ -379,6 +381,9 @@ Ta-dah!
 
 ![[CD3905D0-16E3-4EF9-920B-D1B2232FB498.JPEG]]
 
+![[8B7B40DF-FB3B-4E53-9780-9375F84CCD05.JPEG]]
+
+![[32567B17-F82C-47FE-B727-15D35167C074.JPEG]]
 
 Play Time!
 

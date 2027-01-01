@@ -7,11 +7,15 @@
 
 
 
+## The Machine
+
 Haunted House as I bought it in ~2023.   Everything mostly working when I purchased it. The previous owner had hooked it up to be free play (which is not an option in System 80 settings)
 ![[2liO5driyerL_-WsfOB2fA-0.JPEG]]
 
 
 The first issue that popped up was that the lower right flipper on the main playfield would go "weak" sometimes.. and sometimes come back.  Then last summer I was getting ready to pack it up and bring it back to Somerville when all the solenoid power went dead.
+
+## Teardown
 
 Brought it home and started pulling it apart
 
@@ -58,6 +62,8 @@ I purchased a "Pinball Rotiserie" I could not have done this without it.
 
 Much easier to work on it this way.  This playfield probably weighs 80 lbs with all the stuff on it
 ![[IMG_0015.JPEG]]
+
+## Flipper Rebuild
 
 With everything out. I started making plans for what to do.  This list *quickly* spiraled out of control
 
@@ -137,6 +143,8 @@ Then I soldered them all back into their places... which also took forever becau
 
 ![[IMG_0108.MP4]]
 
+## Dyed Flipper Bats
+
 Flippers rebuilt.  Since I had the bats out, I decided to change their color and **dye the flipper bats**.  I experimented with some hot dye baths.  45 minutes in 180 degree bath.  I did 6 green, and 2 florescent yellow. I also decided to dye some of the double posts that were pretty off-white/yellowed and looked old
 
 ![[IMG_0143.JPEG]]
@@ -148,6 +156,8 @@ I tried it in black (along with 1 3" bat), but still didn't take the dye
 ![[IMG_0219.JPEG]]
 
 It still didn't take. So I just spray painted that one 2" bat.
+
+## LED Conversion
 
 So. While it was open, I made sure to check all the light bulbs and replace them with **LEDs**.  Some were done, but a lot of the difficult to reach bulbs were both not-LED and burned out.  Some of these were a REAL pain to get to.. like this one.  These are the lighted posts that are in the upper left of the main playfield.  You can see these in the video.  
 
@@ -182,6 +192,8 @@ Like this little guy. How the heck are you actually supposed to change this bulb
 I replaced a LOT of lightbulbs.
 
 ![[IMG_0227.JPEG]]
+
+## Repairs and Playfield Cleaning
 
 Fixed this 45 year old broken plastic.  Crazy. you can get reproduction parts for almost any of these games these days.
 
@@ -222,6 +234,8 @@ Some of the repairs are beyond my novice skill set. People out there do repair t
 
 ![[IMG_9596.JPEG]]
 
+
+## Glow Rubbers and UV Lighting
 
 Next, I replaced all the rubbers with new Titan GLOW IN THE DARK.  Why?  because its an option.  Was it the most tasteful decision... probably not.  Do I love it? Absolutely. 
 
@@ -279,6 +293,8 @@ bzzzzzzzzzzzz.....
 ![[D3C8FC38-D771-42A1-9CAD-83A22214F944.JPEG]]
 
 
+## Backbox Lock
+
 The backbox lock was super stuck. It took me 20 minutes to open the lock. Some.compressed air made work like new again
 
 ![[IMG_0319.JPEG]]
@@ -288,6 +304,8 @@ This really is a terrible design.  To unlock the backbox, you have to torque thi
 
 ![[IMG_0320.JPEG]]
 
+
+## Powder-Coated Armor
 
 I was unhappy with the state of the metal on the exterior on the machine.  I originally was just planning to clean it in alchohol bath. But then I decided to powder coat it black instead.
 
@@ -335,6 +353,8 @@ I'll need to find a black coin door latch
 ![[IMG_0318.JPEG]]
 
 
+## Stickers and Plastics
+
 I added some after market stickers and plastics to add a little more color.
 
 
@@ -348,6 +368,9 @@ Ramp sticker. BEWARE! ENTER AT YOUR OWN RISK!!!
 Side art blades. back plastic pieces. 
 
 ![[F3FB8B3A-DCAA-4CE3-820B-C6A7576374DF.JPEG]]
+
+## Reassembly
+
 Putting the playfield back, I ran into this weird issue where the flipper shaft was interfering with the lower playfield plexiglass protector.  I clipped it and it worked.
 
 ![[23C307E5-7DF4-497E-B720-7898E8A7220C.MP4]]
@@ -361,6 +384,8 @@ Putting the playfield back, I ran into this weird issue where the flipper shaft 
 Clipped it off. 
 ![[2C7E6651-CD4C-4F81-8513-EB20EF7CB8CB.JPEG]]
 
+
+## Power On
 
 Finally, got it all back together. Went to power it on.... and nothing.
 

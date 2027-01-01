@@ -33,6 +33,30 @@ function escapeHtml(value) {
     .replaceAll('"', "&quot;");
 }
 
+const tocEntries = [];
+const usedSlugs = new Map();
+
+function slugify(text) {
+  const base =
+    text
+      .toLowerCase()
+      .replace(/<[^>]*>/g, "")
+      .replace(/&[a-z]+;/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "") || "section";
+  const count = usedSlugs.get(base) ?? 0;
+  usedSlugs.set(base, count + 1);
+  return count === 0 ? base : `${base}-${count + 1}`;
+}
+
+function renderToc(entries) {
+  if (entries.length === 0) return "";
+  const items = entries
+    .map(({ id, text }) => `<li><a href="#${id}">${text}</a></li>`)
+    .join("");
+  return `<nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title" class="toc-title">Contents</h2><ol>${items}</ol></nav>`;
+}
+
 const vaultFiles = indexVaultFiles(root);
 const copiedMedia = new Set();
 const missingMedia = new Set();
@@ -106,6 +130,12 @@ const marked = new Marked({
     },
   ],
   renderer: {
+    heading({ tokens, depth }) {
+      const text = this.parser.parseInline(tokens);
+      const id = slugify(text);
+      if (depth === 2) tocEntries.push({ id, text });
+      return `<h${depth} id="${id}">${text}</h${depth}>\n`;
+    },
     link({ href, title, tokens }) {
       const text = this.parser.parseInline(tokens);
       const external = /^https?:\/\//.test(href);
@@ -128,6 +158,7 @@ const template = fs.readFileSync(path.join(root, "scripts", "template.html"), "u
 const html = template
   .replaceAll("{{title}}", escapeHtml(siteTitle))
   .replaceAll("{{description}}", escapeHtml(siteDescription))
+  .replace("{{toc}}", renderToc(tocEntries))
   .replace("{{content}}", articleHtml);
 
 fs.writeFileSync(path.join(outDir, "index.html"), html);
@@ -136,6 +167,7 @@ fs.writeFileSync(
   template
     .replaceAll("{{title}}", "Page not found")
     .replaceAll("{{description}}", escapeHtml(siteDescription))
+    .replace("{{toc}}", "")
     .replace("{{content}}", '<p>This page does not exist. <a href="/">Back to the restoration log</a>.</p>'),
 );
 

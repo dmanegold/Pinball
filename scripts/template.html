@@ -66,6 +66,49 @@
       }
       article ul { padding-left: 1.25rem; margin: 0 0 1.25rem; }
       article li { margin-bottom: 0.5rem; }
+      article h2 {
+        margin: 3.5rem 0 1.25rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid #d6d4cf;
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+        font-weight: 800;
+        font-size: 1.875rem;
+        line-height: 1.15;
+        text-wrap: balance;
+        scroll-margin-top: 1.5rem;
+      }
+      .toc {
+        margin: 0 0 3rem;
+        padding: 1.5rem;
+        background: var(--foreground);
+        color: var(--background);
+        border-radius: var(--radius);
+      }
+      article .toc-title {
+        margin: 0 0 1rem;
+        padding: 0;
+        border: 0;
+        font-family: inherit;
+        line-height: 1.4;
+        color: var(--highlight);
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .toc ol {
+        margin: 0;
+        padding-left: 1.5rem;
+        columns: 2 14rem;
+        column-gap: 2rem;
+      }
+      .toc li { margin-bottom: 0.375rem; break-inside: avoid; }
+      .toc li::marker { color: var(--highlight); font-size: 0.875rem; }
+      .toc a { color: var(--background); text-decoration: none; }
+      .toc a:hover, .toc a:focus-visible { color: var(--highlight); text-decoration: underline; text-underline-offset: 0.2em; }
+      @media (prefers-reduced-motion: no-preference) {
+        html { scroll-behavior: smooth; }
+      }
       article hr { border: 0; border-top: 1px solid #d6d4cf; margin: 3rem 0; }
       .media { margin: 1.5rem 0 2rem; }
       .media img, .media video {
@@ -94,6 +137,7 @@
     </header>
     <main>
       <article class="wrap">
+        {{toc}}
         {{content}}
       </article>
     </main>

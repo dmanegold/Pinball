@@ -1,0 +1,12 @@
+{
+  "name": "pinball",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && python3 -m http.server 3000 --directory dist"
+  },
+  "devDependencies": {
+    "marked": "^18.4.5"
+  }
+}
